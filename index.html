@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>For Lady Ellie ❤️</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: "Georgia", serif;
+  background: linear-gradient(to bottom, #f8f1e7, #f3e5d8);
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 40px;
+}
+
+h1 {
+  font-size: 3em;
+  color: #7a1f1f;
+}
+
+.anniversary {
+  font-size: 1.1em;
+  margin-top: -10px;
+  color: #8b0000;
+  font-style: italic;
+}
+
+.quote {
+  font-size: 1.8em;
+  font-style: italic;
+  margin: 25px 0;
+}
+
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin: 50px 0;
+  flex-wrap: wrap;
+}
+
+.portrait {
+  width: 500px;              /* wider frame */
+  padding: 20px;
+  background: #fff;
+  border: 14px solid #d4af37;
+  box-shadow: 0 20px 45px rgba(0,0,0,0.3);
+  border-radius: 8px;
+}
+
+.portrait img {
+  width: 100%;
+  height: 320px;             /* landscape ratio */
+  object-fit: cover;         /* fills nicely */
+  border-radius: 4px;
+}
+
+button {
+  padding: 15px 35px;
+  font-size: 1.2em;
+  margin: 15px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+#yesBtn {
+  background-color: #7a1f1f;
+  color: white;
+}
+
+#noBtn {
+  background-color: gray;
+  color: white;
+  cursor: not-allowed;
+}
+
+.rose {
+  position: fixed;
+  top: -50px;
+  font-size: 24px;
+  animation: fall 10s linear infinite;
+}
+
+@keyframes fall {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(100vh); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>To Lady Ellie</h1>
+  <div class="anniversary">Since April 16</div>
+
+  <div class="quote">“I burn for you.”</div>
+
+
+  <div class="gallery">
+    <div class="portrait">
+      <img src="IMG_0288.PNG" alt="Us">
+    </div>
+    <div class="portrait">
+      <img src="IMG_0289.PNG" alt="Us">
+    </div>
+  </div>
+
+  <h2>Will You Be My Valentine?</h2>
+
+  <button id="yesBtn" onclick="location.href='celebrate.html'">Yes ❤️</button>
+  <button id="noBtn" disabled>No</button>
+
+</div>
+
+
+</body>
+</html>
